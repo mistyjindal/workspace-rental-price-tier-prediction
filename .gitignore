@@ -1,0 +1,11 @@
+# Competition data (private, large)
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/

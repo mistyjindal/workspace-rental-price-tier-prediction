@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────────
+# Workspace Rental Price Tier Prediction
+# Requirements File
+# Python 3.13 | Anaconda (conda env: base)
+# ─────────────────────────────────────────────────────────────
+
+# ── Core Data Handling ────────────────────────────────────────
+numpy==2.3.5
+pandas==2.3.3
+
+# ── Visualisation ─────────────────────────────────────────────
+matplotlib
+seaborn
+
+# ── Machine Learning ──────────────────────────────────────────
+scikit-learn
+
+# ── Gradient Boosting Models ──────────────────────────────────
+lightgbm
+catboost
+
+# ── Jupyter Notebook ──────────────────────────────────────────
+jupyter
+ipykernel
